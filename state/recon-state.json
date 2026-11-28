@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-11-28T20:15:38.693825+00:00",
+ "catalogue_at": "2026-11-28T21:15:33.404542+00:00",
  "home": {
   "handle": null,
   "title": null
@@ -3408,7 +3408,7 @@
    "type": "Saw"
   },
   "6968554389591": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328690+00:00",
    "handle": "copy-of-cordless-delta-sander-dtsc-400-li-basic",
    "id": "6968554389591",

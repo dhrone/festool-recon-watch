@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-11-28T21:15:33.404542+00:00",
+ "catalogue_at": "2026-11-28T22:15:32.649183+00:00",
  "home": {
   "handle": null,
   "title": null
@@ -4524,7 +4524,7 @@
    "id": "7521099186263",
    "listed": true,
    "price": 39.2,
-   "title": "Grit Abrasives 115x228 P80 GR/50 Granat",
+   "title": "Abrasives 115x228 P80 GR/50 Granat",
    "type": "Other"
   },
   "7521099513943": {
@@ -4574,7 +4574,7 @@
    "id": "7521101185111",
    "listed": true,
    "price": 38.5,
-   "title": "STF 115X228 P320 GR 100X",
+   "title": "Abrasives 115X228 P320 GR 100X",
    "type": "Other"
   },
   "7521101643863": {
@@ -4824,7 +4824,7 @@
    "id": "7805106290775",
    "listed": true,
    "price": 41.0,
-   "title": "Grit Abrasives 115x228 P240 GR/100 Granat",
+   "title": "Abrasives 115x228 P240 GR/100 Granat",
    "type": "Other"
   },
   "7805106978903": {
@@ -4844,7 +4844,7 @@
    "id": "7805108125783",
    "listed": true,
    "price": 26.0,
-   "title": "Grit Abrasives 115x228 P40 GR/50 Granat",
+   "title": "Abrasives 115x228 P40 GR/50 Granat",
    "type": "Other"
   },
   "7805109403735": {

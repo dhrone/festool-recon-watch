@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-11-28T15:15:31.132711+00:00",
+ "catalogue_at": "2026-11-28T16:15:33.464135+00:00",
  "home": {
   "handle": null,
   "title": null
@@ -4978,7 +4978,7 @@
    "type": "Saw"
   },
   "7886342029399": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-25T13:45:35.030359+00:00",
    "handle": "impact-driver-and-drill-set-tid-18-basic-set-t18",
    "id": "7886342029399",

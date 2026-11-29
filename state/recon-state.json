@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-11-29T13:30:37.341006+00:00",
+ "catalogue_at": "2026-11-29T14:30:36.232758+00:00",
  "home": {
   "handle": null,
   "title": null
@@ -2528,7 +2528,7 @@
    "type": "Vac"
   },
   "6587043807319": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328985+00:00",
    "handle": "multi-mode-rotex-sander-ro-90-dx-feq-plus-us",
    "id": "6587043807319",
@@ -4048,7 +4048,7 @@
    "type": "Table"
   },
   "7480297455703": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328472+00:00",
    "handle": "dust-extractor-cleantec-ct-midi-i-hepa",
    "id": "7480297455703",

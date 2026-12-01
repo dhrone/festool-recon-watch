@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-11-30T23:30:36.776100+00:00",
+ "catalogue_at": "2026-12-01T00:30:43.021688+00:00",
  "home": {
   "handle": null,
   "title": null
@@ -2488,7 +2488,7 @@
    "type": "Sander"
   },
   "6578572591191": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.329001+00:00",
    "handle": "cordless-track-saw-tsc-55-5-2-kebi-f-plus",
    "id": "6578572591191",
@@ -3708,7 +3708,7 @@
    "type": "Other"
   },
   "7324325904471": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328589+00:00",
    "handle": "cordless-orbital-sander-rtsc-400-3-0-i-plus",
    "id": "7324325904471",
@@ -4728,7 +4728,7 @@
    "type": "Planer"
   },
   "7723248549975": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328245+00:00",
    "handle": "planex-easy-lhs-e-225-eq-cb",
    "id": "7723248549975",

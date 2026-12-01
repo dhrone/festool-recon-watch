@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-01T10:30:35.875418+00:00",
+ "catalogue_at": "2026-12-01T11:30:41.008622+00:00",
  "home": {
   "handle": "router-of-2200-eb-f-plus-1",
   "title": "Router OF 2200 EB-F-Plus"
@@ -1848,7 +1848,7 @@
    "type": ""
   },
   "4686077493335": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.329170+00:00",
    "handle": "multi-mode-sander-rotex-ro-150-feq-plus",
    "id": "4686077493335",
@@ -1858,7 +1858,7 @@
    "type": "Sander"
   },
   "4686077755479": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.329167+00:00",
    "handle": "multi-mode-sander-rotex-ro-125-feq-plus",
    "id": "4686077755479",
@@ -1938,7 +1938,7 @@
    "type": ""
   },
   "4686080901207": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.329141+00:00",
    "handle": "cordless-jigsaw-carvex-psbc-420-hpc-4-0-ebi-plus",
    "id": "4686080901207",
@@ -2178,7 +2178,7 @@
    "type": "Other"
   },
   "6558510612567": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.329107+00:00",
    "handle": "dust-extractor-cleantec-ct-48-e-ac-hepa",
    "id": "6558510612567",
@@ -2558,7 +2558,7 @@
    "type": "Drill"
   },
   "6592368148567": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328976+00:00",
    "handle": "cordless-orbital-sander-rtsc-400-basic",
    "id": "6592368148567",
@@ -2608,7 +2608,7 @@
    "type": "Other"
   },
   "6592827326551": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328961+00:00",
    "handle": "drywall-sander-planex-lhs-2-225-eqi-plus",
    "id": "6592827326551",
@@ -2848,7 +2848,7 @@
    "type": "Joiner"
   },
   "6798273970263": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328872+00:00",
    "handle": "copy-of-conturo-ka-65-portable-edge-bander",
    "id": "6798273970263",
@@ -2858,7 +2858,7 @@
    "type": "Edgebander"
   },
   "6798275510359": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328869+00:00",
    "handle": "copy-of-cordless-eccentric-sander-etsc-125-li-3-1-basic",
    "id": "6798275510359",
@@ -3128,7 +3128,7 @@
    "type": "Saw"
   },
   "6919473496151": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328781+00:00",
    "handle": "cordless-sliding-compound-miter-saw-kapex-ksc-60-eb-basic",
    "id": "6919473496151",
@@ -3198,7 +3198,7 @@
    "type": "Drill"
   },
   "6919497711703": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328760+00:00",
    "handle": "cordless-track-saw-tsc-55-5-0-kebi-f-plus",
    "id": "6919497711703",
@@ -3518,7 +3518,7 @@
    "type": "Other"
   },
   "7097297928279": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328654+00:00",
    "handle": "hkc-55-5-0-ebi-f-plus",
    "id": "7097297928279",
@@ -3648,7 +3648,7 @@
    "type": "Sander"
   },
   "7299509485655": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328609+00:00",
    "handle": "summer-systainer-sys-187-us",
    "id": "7299509485655",
@@ -3728,7 +3728,7 @@
    "type": "Saw"
   },
   "7328552648791": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328582+00:00",
    "handle": "planex-lhs-2-225-eqi-plus-ct-36-e-ac-dust-extractor",
    "id": "7328552648791",
@@ -3848,7 +3848,7 @@
    "type": "Drills"
   },
   "7409301684311": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328543+00:00",
    "handle": "exoskeleton-exoactive-exo-18-hpc-4-0-i-plus",
    "id": "7409301684311",
@@ -3888,7 +3888,7 @@
    "type": "Vac"
   },
   "7412811235415": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328528+00:00",
    "handle": "dust-extractor-cleantec-ct-36-ei-hepa",
    "id": "7412811235415",
@@ -3898,7 +3898,7 @@
    "type": "Vac"
   },
   "7412812808279": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328525+00:00",
    "handle": "dust-extractor-cleantec-ct-36-ei-ac-hepa",
    "id": "7412812808279",
@@ -3908,7 +3908,7 @@
    "type": "Vac"
   },
   "7412814118999": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328521+00:00",
    "handle": "dust-extractor-cleantec-ct-48-ei-ac-hepa",
    "id": "7412814118999",
@@ -3988,7 +3988,7 @@
    "type": "Sander"
   },
   "7436556566615": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328494+00:00",
    "handle": "etsc-2-125-4-0-i-plus",
    "id": "7436556566615",
@@ -4198,7 +4198,7 @@
    "type": "Other"
   },
   "7521078181975": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328421+00:00",
    "handle": "reversible-cutter-hw-wp-25x5-5x1-1-4x",
    "id": "7521078181975",
@@ -4248,7 +4248,7 @@
    "type": "Other"
   },
   "7521080737879": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328405+00:00",
    "handle": "turbo-dust-bag-set-tfs-rs-400",
    "id": "7521080737879",
@@ -4378,7 +4378,7 @@
    "type": "Other"
   },
   "7521094336599": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328363+00:00",
    "handle": "cover-cap-kv-ak-d15-gr-50",
    "id": "7521094336599",
@@ -4488,7 +4488,7 @@
    "type": "Other"
   },
   "7521098137687": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328328+00:00",
    "handle": "container-set-box-150x300x68-2",
    "id": "7521098137687",
@@ -4518,7 +4518,7 @@
    "type": "Other"
   },
   "7521099186263": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328318+00:00",
    "handle": "grit-abrasives-115x228-p80-gr-50-granat",
    "id": "7521099186263",
@@ -4568,7 +4568,7 @@
    "type": "Other"
   },
   "7521101185111": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328303+00:00",
    "handle": "stf-115x228-p320-gr-100x",
    "id": "7521101185111",
@@ -4598,7 +4598,7 @@
    "type": "Other"
   },
   "7522930655319": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328294+00:00",
    "handle": "lex-3-150-5-air-sander-copy",
    "id": "7522930655319",
@@ -4818,7 +4818,7 @@
    "type": "Other"
   },
   "7805106290775": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328212+00:00",
    "handle": "grit-abrasives-115x228-p240-gr-100-granat",
    "id": "7805106290775",
@@ -4828,7 +4828,7 @@
    "type": "Other"
   },
   "7805106978903": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328209+00:00",
    "handle": "turbo-dust-bag-set-tfs-es-150",
    "id": "7805106978903",
@@ -4838,7 +4838,7 @@
    "type": "Other"
   },
   "7805108125783": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328206+00:00",
    "handle": "grit-abrasives-115x228-p40-gr-50-granat",
    "id": "7805108125783",
@@ -4938,7 +4938,7 @@
    "type": "Systainer"
   },
   "7877408063575": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-19T21:15:34.431278+00:00",
    "handle": "blue-systainer-100-year-sys-m-237-copy",
    "id": "7877408063575",
@@ -4988,7 +4988,7 @@
    "type": "Drills"
   },
   "7886342684759": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-25T13:45:35.030357+00:00",
    "handle": "adapter-ad-ef-m14-80-ergofix",
    "id": "7886342684759",
@@ -4998,7 +4998,7 @@
    "type": ""
   },
   "7886342881367": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-25T13:45:35.030354+00:00",
    "handle": "summer-systainer-sys-187-us-copy",
    "id": "7886342881367",

@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-01T16:30:43.003796+00:00",
+ "catalogue_at": "2026-12-01T17:30:42.043800+00:00",
  "home": {
   "handle": "track-saw-hkc-55-eb-f-basic",
   "title": "Cordless Track Saw HKC 55 EB-F-Basic"
@@ -2738,7 +2738,7 @@
    "type": "Grinders"
   },
   "6774906388567": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328909+00:00",
    "handle": "router-of-2200-eb-f-plus-1",
    "id": "6774906388567",

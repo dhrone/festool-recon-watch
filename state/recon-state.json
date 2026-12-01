@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-01T21:30:38.217714+00:00",
+ "catalogue_at": "2026-12-01T22:30:39.660602+00:00",
  "home": {
   "handle": "copy-of-cordless-sander-etsc-125-li-3-1-i-plus-1",
   "title": "Cordless Sander ETSC 125 Li 3,1 I-Plus"
@@ -2928,7 +2928,7 @@
    "type": "Vac"
   },
   "6838106980439": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328845+00:00",
    "handle": "track-saw-hkc-55-eb-f-basic",
    "id": "6838106980439",

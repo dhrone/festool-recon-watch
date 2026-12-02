@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-02T17:30:42.308545+00:00",
+ "catalogue_at": "2026-12-02T18:30:49.024959+00:00",
  "home": {
   "handle": "finish-orbital-sander-rts-400-req-plus-1",
   "title": "Finish Orbital Sander RTS 400 REQ-Plus"
@@ -1798,7 +1798,7 @@
    "type": "Vac"
   },
   "4685444153431": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.329218+00:00",
    "handle": "finish-orbital-sander-rts-400-req-plus-1",
    "id": "4685444153431",
@@ -2413,7 +2413,7 @@
    "handle": "dust-extractor-cleantec-ct-36-e-ac-hepa",
    "id": "6568082866263",
    "listed": true,
-   "price": 640.25,
+   "price": 689.5,
    "title": "Dust Extractor CLEANTEC CT 36 E AC HEPA",
    "type": "Vac"
   },
@@ -2523,7 +2523,7 @@
    "handle": "dust-extractor-cleantec-ct-36-e-hepa",
    "id": "6585774211159",
    "listed": true,
-   "price": 562.25,
+   "price": 605.5,
    "title": "Dust Extractor CLEANTEC CT 36 E HEPA",
    "type": "Vac"
   },
@@ -2643,7 +2643,7 @@
    "handle": "dust-extractor-cleantec-ct-26-e-hepa",
    "id": "6597016125527",
    "listed": true,
-   "price": 519.35,
+   "price": 559.3,
    "title": "Dust Extractor CLEANTEC CT 26 E HEPA",
    "type": "Vac"
   },
@@ -2753,7 +2753,7 @@
    "handle": "random-orbital-sander-ets-ec-125-3-eq-plus",
    "id": "6777616171095",
    "listed": true,
-   "price": 384.3,
+   "price": 411.75,
    "title": "Random Orbital Sander ETS EC 125/3 EQ-Plus",
    "type": "Sander"
   },
@@ -2833,7 +2833,7 @@
    "handle": "copy-of-domino-joiner-df-500-q-set",
    "id": "6798272102487",
    "listed": true,
-   "price": 883.35,
+   "price": 1019.25,
    "title": "Domino Joiner DF 500 Q Set",
    "type": "Joiner"
   },
@@ -2853,7 +2853,7 @@
    "handle": "copy-of-conturo-ka-65-portable-edge-bander",
    "id": "6798273970263",
    "listed": true,
-   "price": 2519.3,
+   "price": 2699.25,
    "title": "Edge Bander Conturo KA 65",
    "type": "Edgebander"
   },
@@ -2893,7 +2893,7 @@
    "handle": "cleantec-ct-15-e-hepa",
    "id": "6798279508055",
    "listed": true,
-   "price": 288.69,
+   "price": 310.9,
    "title": "Dust Extractor CLEANTEC CT 15 E HEPA",
    "type": "Vac"
   },
@@ -2943,7 +2943,7 @@
    "handle": "plunge-cut-track-saw-ts-55-feq-f-plus",
    "id": "6838107177047",
    "listed": true,
-   "price": 434.85,
+   "price": 501.75,
    "title": "Track Saw TS 55 FEQ-F-Plus",
    "type": "Saw"
   },
@@ -3203,7 +3203,7 @@
    "handle": "cordless-track-saw-tsc-55-5-0-kebi-f-plus",
    "id": "6919497711703",
    "listed": true,
-   "price": 559.3,
+   "price": 599.25,
    "title": "Cordless Track Saw TSC 55 5,0 KEBI-F-Plus",
    "type": "Saw"
   },
@@ -3253,7 +3253,7 @@
    "handle": "tsv-60-keb-f-plus",
    "id": "6924800917591",
    "listed": true,
-   "price": 741.3,
+   "price": 794.25,
    "title": "Track Saw TSV 60 KEB-F-Plus",
    "type": "Saw"
   },
@@ -3463,7 +3463,7 @@
    "handle": "copy-of-cordless-sander-etsc-125-li-3-1-i-plus-1",
    "id": "7007314772055",
    "listed": true,
-   "price": 299.5,
+   "price": 419.3,
    "title": "Cordless Sander ETSC 125 Li 3,1 I-Plus",
    "type": "Sander"
   },
@@ -3523,7 +3523,7 @@
    "handle": "hkc-55-5-0-ebi-f-plus",
    "id": "7097297928279",
    "listed": true,
-   "price": 519.35,
+   "price": 559.3,
    "title": "Cordless Track Saw HKC 55 5,0 EBI-F-Plus",
    "type": "Saw"
   },
@@ -3893,7 +3893,7 @@
    "handle": "dust-extractor-cleantec-ct-36-ei-hepa",
    "id": "7412811235415",
    "listed": true,
-   "price": 699.3,
+   "price": 749.25,
    "title": "Dust Extractor CLEANTEC CT 36 EI HEPA",
    "type": "Vac"
   },
@@ -3903,7 +3903,7 @@
    "handle": "dust-extractor-cleantec-ct-36-ei-ac-hepa",
    "id": "7412812808279",
    "listed": true,
-   "price": 769.3,
+   "price": 824.25,
    "title": "Dust Extractor CLEANTEC CT 36 EI AC HEPA",
    "type": "Vac"
   },
@@ -3913,7 +3913,7 @@
    "handle": "dust-extractor-cleantec-ct-48-ei-ac-hepa",
    "id": "7412814118999",
    "listed": true,
-   "price": 719.4,
+   "price": 839.3,
    "title": "Dust Extractor CLEANTEC CT 48 EI AC HEPA",
    "type": "Vac"
   },
@@ -3993,7 +3993,7 @@
    "handle": "etsc-2-125-4-0-i-plus",
    "id": "7436556566615",
    "listed": true,
-   "price": 415.35,
+   "price": 447.3,
    "title": "Cordless Sander ETSC 2 125 4,0 I-Plus",
    "type": "Sander"
   },
@@ -4073,7 +4073,7 @@
    "handle": "dust-extractor-ct-15-hepa",
    "id": "7520602030167",
    "listed": true,
-   "price": 314.3,
+   "price": 336.75,
    "title": "Dust Extractor CT 15 HEPA",
    "type": "Vac"
   },
@@ -4733,7 +4733,7 @@
    "handle": "planex-easy-lhs-e-225-eq-cb",
    "id": "7723248549975",
    "listed": true,
-   "price": 349.5,
+   "price": 436.87,
    "title": "PLANEX easy LHS-E 225 EQ-CB",
    "type": "Sander"
   },

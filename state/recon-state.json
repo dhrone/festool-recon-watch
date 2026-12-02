@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-02T14:30:41.097237+00:00",
+ "catalogue_at": "2026-12-02T15:30:41.589323+00:00",
  "home": {
   "handle": "dust-extractor-cleantec-ct-26-ei-hepa",
   "title": "Dust Extractor CLEANTEC CT 26 EI HEPA"
@@ -1628,7 +1628,7 @@
    "type": "Other"
   },
   "4364131500119": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328619+00:00",
    "handle": "mobile-workshop-mw-1000-basic",
    "id": "4364131500119",

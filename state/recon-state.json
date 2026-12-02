@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-02T04:30:39.602170+00:00",
+ "catalogue_at": "2026-12-02T05:30:37.203038+00:00",
  "home": {
   "handle": "mobile-workshop-mw-1000-basic",
   "title": "Mobile workshop MW 1000 Basic"
@@ -3458,7 +3458,7 @@
    "type": "Drill"
   },
   "7007314772055": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328674+00:00",
    "handle": "copy-of-cordless-sander-etsc-125-li-3-1-i-plus-1",
    "id": "7007314772055",

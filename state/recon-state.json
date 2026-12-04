@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-04T21:00:45.108404+00:00",
+ "catalogue_at": "2026-12-04T22:00:43.702122+00:00",
  "home": {
   "handle": "plunge-cut-track-saw-ts-60-keb-f-plus",
   "title": "Track Saw TS 60 KEB-F-Plus"
@@ -568,7 +568,7 @@
    "type": "Sander"
   },
   "1378121285719": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.329579+00:00",
    "handle": "dust-extractor-ct-sys-cleantec",
    "id": "1378121285719",
@@ -2988,7 +2988,7 @@
    "type": "Other"
   },
   "6849925218391": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328825+00:00",
    "handle": "bluetooth-speaker-toprock-sys3-bt20-m-137",
    "id": "6849925218391",
@@ -3118,7 +3118,7 @@
    "type": "Other"
   },
   "6919470841943": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328784+00:00",
    "handle": "plunge-cut-track-saw-ts-60-keb-f-plus",
    "id": "6919470841943",
@@ -3558,7 +3558,7 @@
    "type": "Drill"
   },
   "7236562583639": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328641+00:00",
    "handle": "extension-set-ka-ug-ks-60-r-l",
    "id": "7236562583639",
@@ -3568,7 +3568,7 @@
    "type": "Other"
   },
   "7236567138391": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328638+00:00",
    "handle": "extension-set-ka-ug-ks-120-r-l-metric",
    "id": "7236567138391",
@@ -3608,7 +3608,7 @@
    "type": "Sander"
   },
   "7262941413463": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328625+00:00",
    "handle": "extension-set-ka-ug-ks-120-r-l-metric-copy",
    "id": "7262941413463",
@@ -3928,7 +3928,7 @@
    "type": "Other"
   },
   "7413794537559": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328514+00:00",
    "handle": "router-of-1010-rebq-plus",
    "id": "7413794537559",
@@ -4018,7 +4018,7 @@
    "type": "Other"
   },
   "7436557844567": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328483+00:00",
    "handle": "air-filter-sys-air-copy",
    "id": "7436557844567",
@@ -4898,7 +4898,7 @@
    "type": "Drill"
   },
   "7846362841175": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328181+00:00",
    "handle": "hkc-55-keb-f-basic",
    "id": "7846362841175",
@@ -4968,7 +4968,7 @@
    "type": "Sander"
   },
   "7886340522071": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-25T13:45:35.030361+00:00",
    "handle": "cordless-track-saw-tsc-55-kseb-basic",
    "id": "7886340522071",
@@ -5115,6 +5115,16 @@
    "listed": true,
    "price": 70.4,
    "title": "Bluetooth Module set CT-F I/M Set",
+   "type": "Other"
+  },
+  "7906024652887": {
+   "available": true,
+   "first_seen": "2026-12-04T22:00:43.702399+00:00",
+   "handle": "starter-kit-18v-2xtbx8-sca16",
+   "id": "7906024652887",
+   "listed": true,
+   "price": 295.2,
+   "title": "Starter Kit 18V 2xTBX8/SCA16",
    "type": "Other"
   },
   "81040310293": {

@@ -1,10 +1,10 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-04T22:00:43.702122+00:00",
+ "catalogue_at": "2026-12-04T23:00:42.184119+00:00",
  "home": {
-  "handle": "plunge-cut-track-saw-ts-60-keb-f-plus",
-  "title": "Track Saw TS 60 KEB-F-Plus"
+  "handle": "router-of-1010-rebq-plus",
+  "title": "Router OF 1010 REBQ-Plus"
  },
  "products": {
   "11717227925": {
@@ -3118,7 +3118,7 @@
    "type": "Other"
   },
   "6919470841943": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328784+00:00",
    "handle": "plunge-cut-track-saw-ts-60-keb-f-plus",
    "id": "6919470841943",

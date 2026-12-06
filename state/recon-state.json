@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-06T05:00:41.003882+00:00",
+ "catalogue_at": "2026-12-06T06:00:45.397285+00:00",
  "home": {
   "handle": "finish-orbital-sander-rts-400-req-plus-1",
   "title": "Finish Orbital Sander RTS 400 REQ-Plus"
@@ -3558,7 +3558,7 @@
    "type": "Drill"
   },
   "7236562583639": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328641+00:00",
    "handle": "extension-set-ka-ug-ks-60-r-l",
    "id": "7236562583639",

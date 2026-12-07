@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-07T21:00:47.652408+00:00",
+ "catalogue_at": "2026-12-07T22:00:50.637861+00:00",
  "home": {
   "handle": "cordless-oscillator-vecturo-osc-18-e-basic-set",
   "title": "Cordless Oscillator VECTURO OSC 18 E-Basic-Set"
@@ -4968,7 +4968,7 @@
    "type": "Sander"
   },
   "7886340522071": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-25T13:45:35.030361+00:00",
    "handle": "cordless-track-saw-tsc-55-kseb-basic",
    "id": "7886340522071",

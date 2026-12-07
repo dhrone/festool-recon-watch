@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-07T20:00:41.153273+00:00",
+ "catalogue_at": "2026-12-07T21:00:47.652408+00:00",
  "home": {
   "handle": "finish-orbital-sander-rts-400-req-plus-1",
   "title": "Finish Orbital Sander RTS 400 REQ-Plus"
@@ -2278,7 +2278,7 @@
    "type": "Sander"
   },
   "6564355342423": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.329070+00:00",
    "handle": "cordless-oscillator-vecturo-osc-18-e-basic-set",
    "id": "6564355342423",
@@ -2938,7 +2938,7 @@
    "type": "Saw"
   },
   "6838107177047": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328842+00:00",
    "handle": "plunge-cut-track-saw-ts-55-feq-f-plus",
    "id": "6838107177047",
@@ -4008,7 +4008,7 @@
    "type": "Sander"
   },
   "7436557746263": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328487+00:00",
    "handle": "air-filter-sys-air",
    "id": "7436557746263",
@@ -4058,7 +4058,7 @@
    "type": "Vac"
   },
   "7520601702487": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328469+00:00",
    "handle": "sys-18v-2x8-0-2xsca16-energy-set",
    "id": "7520601702487",
@@ -4968,7 +4968,7 @@
    "type": "Sander"
   },
   "7886340522071": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-25T13:45:35.030361+00:00",
    "handle": "cordless-track-saw-tsc-55-kseb-basic",
    "id": "7886340522071",

@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-08T13:00:48.537036+00:00",
+ "catalogue_at": "2026-12-08T14:00:43.710655+00:00",
  "home": {
   "handle": "air-filter-sys-air",
   "title": "Air filter SYS-AIR"
@@ -4058,7 +4058,7 @@
    "type": "Vac"
   },
   "7520601702487": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328469+00:00",
    "handle": "sys-18v-2x8-0-2xsca16-energy-set",
    "id": "7520601702487",

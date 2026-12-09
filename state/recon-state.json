@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-09T17:00:44.472444+00:00",
+ "catalogue_at": "2026-12-09T18:00:42.719878+00:00",
  "home": {
   "handle": "finish-orbital-sander-rts-400-req-plus-1",
   "title": "Finish Orbital Sander RTS 400 REQ-Plus"
@@ -4008,7 +4008,7 @@
    "type": "Sander"
   },
   "7436557746263": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328487+00:00",
    "handle": "air-filter-sys-air",
    "id": "7436557746263",

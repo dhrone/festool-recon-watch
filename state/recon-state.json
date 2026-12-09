@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-09T21:00:45.749056+00:00",
+ "catalogue_at": "2026-12-09T22:00:47.021391+00:00",
  "home": {
   "handle": "finish-orbital-sander-rts-400-req-plus-1",
   "title": "Finish Orbital Sander RTS 400 REQ-Plus"
@@ -3128,7 +3128,7 @@
    "type": "Saw"
   },
   "6919473496151": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328781+00:00",
    "handle": "cordless-sliding-compound-miter-saw-kapex-ksc-60-eb-basic",
    "id": "6919473496151",

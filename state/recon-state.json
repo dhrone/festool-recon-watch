@@ -1,10 +1,10 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-11T20:15:32.581737+00:00",
+ "catalogue_at": "2026-12-11T21:30:42.133063+00:00",
  "home": {
-  "handle": "cordless-sliding-compound-miter-saw-kapex-ksc-60-eb-basic",
-  "title": "Cordless Miter Saw KAPEX KSC 60 EB-Basic"
+  "handle": "sliding-compound-miter-saw-kapex-ks-120-reb-2019-model",
+  "title": "Miter Saw KAPEX KS 120 REB"
  },
  "products": {
   "11717227925": {
@@ -1548,7 +1548,7 @@
    "type": "Sander"
   },
   "4364067766359": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:51.369076+00:00",
    "handle": "sliding-compound-miter-saw-kapex-ks-120-reb-2019-model",
    "id": "4364067766359",
@@ -1848,7 +1848,7 @@
    "type": ""
   },
   "4686077493335": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.329170+00:00",
    "handle": "multi-mode-sander-rotex-ro-150-feq-plus",
    "id": "4686077493335",

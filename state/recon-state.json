@@ -1,10 +1,10 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-14T21:15:32.144481+00:00",
+ "catalogue_at": "2026-12-14T22:15:37.737692+00:00",
  "home": {
-  "handle": "multi-mode-sander-rotex-ro-150-feq-plus",
-  "title": "Multi-Mode Sander ROTEX RO 150 FEQ-Plus"
+  "handle": "csc-sys-50-ebi-basic",
+  "title": "Cordless Table Saw CSC SYS 50 EBI-Basic"
  },
  "products": {
   "11717227925": {
@@ -2408,7 +2408,7 @@
    "type": "Other"
   },
   "6568082866263": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.329028+00:00",
    "handle": "dust-extractor-cleantec-ct-36-e-ac-hepa",
    "id": "6568082866263",
@@ -3398,7 +3398,7 @@
    "type": "Vac"
   },
   "6952330821719": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328693+00:00",
    "handle": "csc-sys-50-ebi-basic",
    "id": "6952330821719",
@@ -3878,7 +3878,7 @@
    "type": "Saw"
   },
   "7412809924695": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328531+00:00",
    "handle": "dust-extractor-cleantec-ct-26-ei-hepa",
    "id": "7412809924695",

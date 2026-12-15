@@ -1,10 +1,10 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-15T14:15:37.116264+00:00",
+ "catalogue_at": "2026-12-15T15:15:35.848938+00:00",
  "home": {
-  "handle": "dust-extractor-cleantec-ct-36-e-ac-hepa",
-  "title": "Dust Extractor CLEANTEC CT 36 E AC HEPA"
+  "handle": "finish-orbital-sander-rts-400-req-plus-1",
+  "title": "Finish Orbital Sander RTS 400 REQ-Plus"
  },
  "products": {
   "11717227925": {
@@ -2408,7 +2408,7 @@
    "type": "Other"
   },
   "6568082866263": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.329028+00:00",
    "handle": "dust-extractor-cleantec-ct-36-e-ac-hepa",
    "id": "6568082866263",

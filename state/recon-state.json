@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-15T00:15:34.048770+00:00",
+ "catalogue_at": "2026-12-15T01:15:34.527669+00:00",
  "home": {
   "handle": "tsv-60-keb-f-plus",
   "title": "Track Saw TSV 60 KEB-F-Plus"
@@ -3398,7 +3398,7 @@
    "type": "Vac"
   },
   "6952330821719": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328693+00:00",
    "handle": "csc-sys-50-ebi-basic",
    "id": "6952330821719",

@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-15T20:15:33.289206+00:00",
+ "catalogue_at": "2026-12-15T21:15:35.151928+00:00",
  "home": {
   "handle": "tsv-60-keb-f-plus",
   "title": "Track Saw TSV 60 KEB-F-Plus"
@@ -5125,6 +5125,16 @@
    "listed": true,
    "price": 295.2,
    "title": "Starter Kit 18V 2xTBX8/SCA16",
+   "type": "Other"
+  },
+  "7929512263767": {
+   "available": false,
+   "first_seen": "2026-12-15T21:15:35.152143+00:00",
+   "handle": "hybrid-work-light-duo-h-i-basic-syslite",
+   "id": "7929512263767",
+   "listed": true,
+   "price": 279.2,
+   "title": "Hybrid Work Light DUO-H I-Basic SYSLITE",
    "type": "Other"
   },
   "81040310293": {

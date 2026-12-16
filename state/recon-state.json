@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-16T14:15:32.661534+00:00",
+ "catalogue_at": "2026-12-16T15:15:36.645991+00:00",
  "home": {
   "handle": "multi-mode-sander-rotex-ro-150-feq-plus",
   "title": "Multi-Mode Sander ROTEX RO 150 FEQ-Plus"
@@ -3248,7 +3248,7 @@
    "type": "Other"
   },
   "6924800917591": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328744+00:00",
    "handle": "tsv-60-keb-f-plus",
    "id": "6924800917591",

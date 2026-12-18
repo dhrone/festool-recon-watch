@@ -1,10 +1,10 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-18T22:15:53.135622+00:00",
+ "catalogue_at": "2026-12-18T23:15:55.896028+00:00",
  "home": {
-  "handle": "hybrid-work-light-duo-h-i-basic-syslite",
-  "title": "Hybrid Work Light DUO-H I-Basic SYSLITE"
+  "handle": "extension-set-ka-ug-ks-120-r-l-d",
+  "title": "Extension Set KA-UG-KS 120 R/L/D"
  },
  "products": {
   "11717227925": {
@@ -5128,7 +5128,7 @@
    "type": "Other"
   },
   "7929512263767": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-12-15T21:15:35.152143+00:00",
    "handle": "hybrid-work-light-duo-h-i-basic-syslite",
    "id": "7929512263767",

@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-18T20:15:40.150252+00:00",
+ "catalogue_at": "2026-12-18T21:15:37.783155+00:00",
  "home": {
   "handle": "multi-mode-sander-rotex-ro-150-feq-plus",
   "title": "Multi-Mode Sander ROTEX RO 150 FEQ-Plus"
@@ -5135,6 +5135,16 @@
    "listed": true,
    "price": 279.2,
    "title": "Hybrid Work Light DUO-H I-Basic SYSLITE",
+   "type": "Other"
+  },
+  "7940513693783": {
+   "available": false,
+   "first_seen": "2026-12-18T21:15:37.783389+00:00",
+   "handle": "extension-set-ka-ug-ks-120-r-l-d",
+   "id": "7940513693783",
+   "listed": true,
+   "price": 559.2,
+   "title": "Extension Set KA-UG-KS 120 R/L/D",
    "type": "Other"
   },
   "81040310293": {

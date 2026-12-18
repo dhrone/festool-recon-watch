@@ -1,10 +1,10 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-18T21:15:37.783155+00:00",
+ "catalogue_at": "2026-12-18T22:15:53.135622+00:00",
  "home": {
-  "handle": "multi-mode-sander-rotex-ro-150-feq-plus",
-  "title": "Multi-Mode Sander ROTEX RO 150 FEQ-Plus"
+  "handle": "hybrid-work-light-duo-h-i-basic-syslite",
+  "title": "Hybrid Work Light DUO-H I-Basic SYSLITE"
  },
  "products": {
   "11717227925": {
@@ -3198,7 +3198,7 @@
    "type": "Drill"
   },
   "6919497711703": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328760+00:00",
    "handle": "cordless-track-saw-tsc-55-5-0-kebi-f-plus",
    "id": "6919497711703",
@@ -3988,7 +3988,7 @@
    "type": "Sander"
   },
   "7436556566615": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328494+00:00",
    "handle": "etsc-2-125-4-0-i-plus",
    "id": "7436556566615",
@@ -5128,7 +5128,7 @@
    "type": "Other"
   },
   "7929512263767": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-12-15T21:15:35.152143+00:00",
    "handle": "hybrid-work-light-duo-h-i-basic-syslite",
    "id": "7929512263767",
@@ -5138,7 +5138,7 @@
    "type": "Other"
   },
   "7940513693783": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-12-18T21:15:37.783389+00:00",
    "handle": "extension-set-ka-ug-ks-120-r-l-d",
    "id": "7940513693783",

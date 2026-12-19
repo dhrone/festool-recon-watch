@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-18T23:15:55.896028+00:00",
+ "catalogue_at": "2026-12-19T00:15:36.372798+00:00",
  "home": {
   "handle": "sliding-compound-miter-saw-kapex-ks-120-reb-2019-model",
   "title": "Miter Saw KAPEX KS 120 REB"
@@ -5138,7 +5138,7 @@
    "type": "Other"
   },
   "7940513693783": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-12-18T21:15:37.783389+00:00",
    "handle": "extension-set-ka-ug-ks-120-r-l-d",
    "id": "7940513693783",

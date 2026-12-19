@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-19T20:15:38.921998+00:00",
+ "catalogue_at": "2026-12-19T21:15:56.936922+00:00",
  "home": {
   "handle": "cordless-track-saw-tsc-55-5-0-kebi-f-plus",
   "title": "Cordless Track Saw TSC 55 5,0 KEBI-F-Plus"
@@ -1548,7 +1548,7 @@
    "type": "Sander"
   },
   "4364067766359": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:51.369076+00:00",
    "handle": "sliding-compound-miter-saw-kapex-ks-120-reb-2019-model",
    "id": "4364067766359",

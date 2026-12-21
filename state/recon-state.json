@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-21T21:15:38.024091+00:00",
+ "catalogue_at": "2026-12-21T22:15:40.199800+00:00",
  "home": {
   "handle": "dust-extractor-cleantec-ct-36-ei-hepa",
   "title": "Dust Extractor CLEANTEC CT 36 EI HEPA"
@@ -3888,7 +3888,7 @@
    "type": "Vac"
   },
   "7412811235415": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328528+00:00",
    "handle": "dust-extractor-cleantec-ct-36-ei-hepa",
    "id": "7412811235415",

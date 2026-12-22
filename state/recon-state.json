@@ -1,10 +1,10 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-22T20:15:56.875540+00:00",
+ "catalogue_at": "2026-12-22T21:15:40.486307+00:00",
  "home": {
-  "handle": "dust-extractor-cleantec-ct-36-ei-hepa",
-  "title": "Dust Extractor CLEANTEC CT 36 EI HEPA"
+  "handle": "cordless-delta-sander-dtsc-400-3-0-i-plus",
+  "title": "Cordless delta sander DTSC 400 3,0 I-Plus"
  },
  "products": {
   "11717227925": {
@@ -2178,7 +2178,7 @@
    "type": "Other"
   },
   "6558510612567": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.329107+00:00",
    "handle": "dust-extractor-cleantec-ct-48-e-ac-hepa",
    "id": "6558510612567",
@@ -2858,7 +2858,7 @@
    "type": "Edgebander"
   },
   "6798275510359": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328869+00:00",
    "handle": "copy-of-cordless-eccentric-sander-etsc-125-li-3-1-basic",
    "id": "6798275510359",
@@ -3468,7 +3468,7 @@
    "type": "Sander"
   },
   "7020347064407": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328670+00:00",
    "handle": "cordless-delta-sander-dtsc-400-3-0-i-plus",
    "id": "7020347064407",
@@ -3708,7 +3708,7 @@
    "type": "Other"
   },
   "7324325904471": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328589+00:00",
    "handle": "cordless-orbital-sander-rtsc-400-3-0-i-plus",
    "id": "7324325904471",

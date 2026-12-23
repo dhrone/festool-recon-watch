@@ -1,10 +1,10 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-23T16:15:42.481198+00:00",
+ "catalogue_at": "2026-12-23T17:15:45.522242+00:00",
  "home": {
-  "handle": "copy-of-cordless-eccentric-sander-etsc-125-li-3-1-basic",
-  "title": "Cordless ETSC 125 Li 3,1-Basic"
+  "handle": "cordless-orbital-sander-rtsc-400-3-0-i-plus",
+  "title": "Cordless orbital sander RTSC 400 3,0 I-Plus"
  },
  "products": {
   "11717227925": {
@@ -3708,7 +3708,7 @@
    "type": "Other"
   },
   "7324325904471": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328589+00:00",
    "handle": "cordless-orbital-sander-rtsc-400-3-0-i-plus",
    "id": "7324325904471",

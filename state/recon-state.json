@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-23T00:15:43.848902+00:00",
+ "catalogue_at": "2026-12-23T01:15:41.226706+00:00",
  "home": {
   "handle": "cordless-orbital-sander-rtsc-400-3-0-i-plus",
   "title": "Cordless orbital sander RTSC 400 3,0 I-Plus"
@@ -3468,7 +3468,7 @@
    "type": "Sander"
   },
   "7020347064407": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328670+00:00",
    "handle": "cordless-delta-sander-dtsc-400-3-0-i-plus",
    "id": "7020347064407",

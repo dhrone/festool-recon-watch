@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-28T01:15:39.767855+00:00",
+ "catalogue_at": "2026-12-28T02:15:42.551454+00:00",
  "home": {
   "handle": "multi-mode-sander-rotex-ro-150-feq-plus",
   "title": "Multi-Mode Sander ROTEX RO 150 FEQ-Plus"
@@ -2338,7 +2338,7 @@
    "type": "Jigsaw"
   },
   "6566873661527": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.329049+00:00",
    "handle": "cordless-jigsaw-carvex-psc-420-eb-basic",
    "id": "6566873661527",

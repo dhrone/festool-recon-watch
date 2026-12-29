@@ -1,10 +1,10 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-29T14:15:41.948614+00:00",
+ "catalogue_at": "2026-12-29T15:15:45.013265+00:00",
  "home": {
-  "handle": "cordless-mobile-dust-extractor-ctc-midi-i-hepa-basic",
-  "title": "Cordless Dust Extractor CTC MIDI I HEPA-Basic"
+  "handle": "bluetooth-speaker-toprock-sys3-bt20-m-137",
+  "title": "Bluetooth\u00ae speaker TOPROCK SYS3 BT20 M 137"
  },
  "products": {
   "11717227925": {
@@ -3078,7 +3078,7 @@
    "type": "Other"
   },
   "6898558140503": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328797+00:00",
    "handle": "cordless-mobile-dust-extractor-ctc-midi-i-hepa-basic",
    "id": "6898558140503",
@@ -4658,7 +4658,7 @@
    "type": "Other"
   },
   "7629089865815": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328270+00:00",
    "handle": "df-500-rq-set",
    "id": "7629089865815",
@@ -4748,7 +4748,7 @@
    "type": "Other"
   },
   "7742184489047": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328239+00:00",
    "handle": "router-of-1400-eq-f-plus",
    "id": "7742184489047",

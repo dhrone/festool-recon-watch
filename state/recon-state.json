@@ -1,7 +1,7 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-29T13:15:35.091932+00:00",
+ "catalogue_at": "2026-12-29T14:15:41.948614+00:00",
  "home": {
   "handle": "router-of-1400-eq-f-plus",
   "title": "Router OF 1400 EQ-F-Plus"
@@ -1848,7 +1848,7 @@
    "type": ""
   },
   "4686077493335": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.329170+00:00",
    "handle": "multi-mode-sander-rotex-ro-150-feq-plus",
    "id": "4686077493335",
@@ -2898,7 +2898,7 @@
    "type": "Vac"
   },
   "6822268174423": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328855+00:00",
    "handle": "copy-of-domino-xl-df-700-joiner-set",
    "id": "6822268174423",
@@ -2988,7 +2988,7 @@
    "type": "Other"
   },
   "6849925218391": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328825+00:00",
    "handle": "bluetooth-speaker-toprock-sys3-bt20-m-137",
    "id": "6849925218391",
@@ -3048,7 +3048,7 @@
    "type": "Light"
   },
   "6888780398679": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328806+00:00",
    "handle": "plunge-cut-track-saw-ts-75-eq-f-plus",
    "id": "6888780398679",
@@ -3078,7 +3078,7 @@
    "type": "Other"
   },
   "6898558140503": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328797+00:00",
    "handle": "cordless-mobile-dust-extractor-ctc-midi-i-hepa-basic",
    "id": "6898558140503",
@@ -3248,7 +3248,7 @@
    "type": "Other"
   },
   "6924800917591": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328744+00:00",
    "handle": "tsv-60-keb-f-plus",
    "id": "6924800917591",
@@ -3988,7 +3988,7 @@
    "type": "Sander"
   },
   "7436556566615": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328494+00:00",
    "handle": "etsc-2-125-4-0-i-plus",
    "id": "7436556566615",
@@ -4658,7 +4658,7 @@
    "type": "Other"
   },
   "7629089865815": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328270+00:00",
    "handle": "df-500-rq-set",
    "id": "7629089865815",
@@ -4748,7 +4748,7 @@
    "type": "Other"
   },
   "7742184489047": {
-   "available": false,
+   "available": true,
    "first_seen": "2026-11-10T13:27:36.328239+00:00",
    "handle": "router-of-1400-eq-f-plus",
    "id": "7742184489047",

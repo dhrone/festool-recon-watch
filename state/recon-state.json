@@ -1,10 +1,10 @@
 {
  "backoff_s": 0,
  "backoff_until": null,
- "catalogue_at": "2026-12-30T02:15:38.785418+00:00",
+ "catalogue_at": "2026-12-30T03:15:59.927862+00:00",
  "home": {
-  "handle": "etsc-2-125-4-0-i-plus",
-  "title": "Cordless Sander ETSC 2 125 4,0 I-Plus"
+  "handle": "dust-extractor-cleantec-ct-36-ei-hepa",
+  "title": "Dust Extractor CLEANTEC CT 36 EI HEPA"
  },
  "products": {
   "11717227925": {
@@ -3248,7 +3248,7 @@
    "type": "Other"
   },
   "6924800917591": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328744+00:00",
    "handle": "tsv-60-keb-f-plus",
    "id": "6924800917591",
@@ -3988,7 +3988,7 @@
    "type": "Sander"
   },
   "7436556566615": {
-   "available": true,
+   "available": false,
    "first_seen": "2026-11-10T13:27:36.328494+00:00",
    "handle": "etsc-2-125-4-0-i-plus",
    "id": "7436556566615",
